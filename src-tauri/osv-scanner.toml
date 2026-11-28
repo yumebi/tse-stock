@@ -17,3 +17,8 @@ id = "RUSTSEC-2024-0370"
 ignoreUntil = 2026-12-31
 reason = "proc-macro-error は Tauri が使うビルド時のマクロ。修正版がなく、実行時には影響しない。Tauri 側の更新待ち"
 
+
+[[IgnoredVulns]]
+id = "RUSTSEC-2026-0543"
+ignoreUntil = 2026-12-31
+reason = "chrono のメンテナンス終了の通知で、脆弱性ではない。Tauri などの依存で入るため、すぐには外せない。依存先が乗り換えるまで様子を見る。"
