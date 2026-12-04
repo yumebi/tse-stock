@@ -1,6 +1,6 @@
 [package]
 name = "tse-stock"
-version = "1.4.5"
+version = "1.4.6"
 edition = "2021"
 
 [lib]
