@@ -11,7 +11,7 @@
     "tauri": "tauri"
   },
   "dependencies": {
-    "@tauri-apps/api": "^2.11.1",
+    "@tauri-apps/api": "^2.13.0",
     "lightweight-charts": "^5.3.0"
   },
   "devDependencies": {
